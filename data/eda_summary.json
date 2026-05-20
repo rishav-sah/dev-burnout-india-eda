@@ -1,0 +1,39 @@
+{
+  "total_records": 5000,
+  "total_features": 50,
+  "numeric_features": 28,
+  "categorical_features": 22,
+  "missing_values_total": 2159,
+  "missing_by_column": {
+    "upskilling_hours_per_week": 125,
+    "leetcode_problems_solved": 125,
+    "certifications_count": 125,
+    "side_projects_count": 125,
+    "github_activity_score": 125,
+    "interview_preparation_hours_weekly": 125,
+    "caffeine_intake_per_day": 125,
+    "social_media_usage_hours": 125,
+    "therapy_or_counseling": 125,
+    "emergency_savings_months": 125,
+    "linkedin_job_search_activity": 909
+  },
+  "duplicate_rows": 0,
+  "target_distribution": {
+    "Low": 2983,
+    "Medium": 1390,
+    "High": 627
+  },
+  "mentally_exhausted_distribution": {
+    "No": 2945,
+    "Yes": 2055
+  },
+  "likely_to_switch_distribution": {
+    "No": 3445,
+    "Maybe": 1116,
+    "Yes": 439
+  },
+  "high_layoff_risk_distribution": {
+    "No": 4864,
+    "Yes": 136
+  }
+}
